@@ -1,13 +1,13 @@
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-01: Selecionar Andares |
-| **Função** |  |
-| **Atores** |  |
-| **Pré-condição** | |
-| **Pós-condição** |  |
-| **Fluxo principal** | |
-| **Fluxo alternativo** | |
-| **Fluxo de exceção** | |
+| **Função** | Selecionar andares e mover elevador |
+| **Atores** | Usuário do elevador |
+| **Pré-condição** |  |
+| **Pós-condição** | Estar no andar de destino |
+| **Fluxo principal** | 1. Usuário digita o andar e clica no símbolo de confirmar.<br>2. Sistema recebe requisito de andares, varificando se o andar é VIP, verificando origem e destino.<br>3. Sistema verifica disponibilidade de elevadores.<br> 4. Sistema requisita o elevador que melhor atende o usuário.<br>5. Sistema vai para a OC-02.<br> 6. Elevador move até o andar de origem do usuário. <br>7. Elevador chega no andar de origem e abre a porta.<br> 8. Elevador espera o tempo definido pela central de comando para fechar as portas.<br> 9. Elevador verifica se o sensor não está obstruído. |
+| **Fluxo alternativo** | 2a1.1. Sistema vai para o caso de uso UC-08.<br>9a1.1. Elevador verifica que o sensor está obstruído.<br> 9a1.2. Elevador espera o tempo definido novamente.<br> 9a1.3. Elevador verifica novamente o sensor para saber se está obstruído.<br> 9a1.3.1. Elevador verifica que o sensor não está obstruído. |
+| **Fluxo de exceção** | 5e1.1. Elevador para nos andares de destinos nas filas caso haja algum antes do andar de origem. <br>5e1.2. Elevador volta ao fluxo principal 5. |
 
 | Especificação | Descrição |
 | --- | --- |
