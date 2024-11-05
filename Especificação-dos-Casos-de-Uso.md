@@ -12,11 +12,11 @@
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-02: Atualizar Display |
-| **Função** |  |
+| **Função** | Atualizar display interno e externo do elevador. |
 | **Atores** |  |
-| **Pré-condição** | |
-| **Pós-condição** |  |
-| **Fluxo principal** | |
+| **Pré-condição** | Elevador estar funcionando e elevador  |
+| **Pós-condição** | Display estar atualizado |
+| **Fluxo principal** | 1.1. Sistema verifica o andar que está, parando ou passando. <br>1.2. Sistema atualiza o display do elevador, tanto externo quanto interno, para o andar atual. <br>2.1. Sistema verifica qual sentido que está indo. <br>2.2. Sistema atuliza o display de sentido, tanto internamente quanto externamente. <br>3.1. Sistema recebe novo andar a ser adicionado. <br>3.2. Sistema atualiza a lista de paradas do elevador.<br>3.3. Sistema atualiza o display interno do elevador. |
 | **Fluxo alternativo** | |
 | **Fluxo de exceção** | |
 
