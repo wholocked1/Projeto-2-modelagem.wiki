@@ -23,65 +23,65 @@
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-03: Realizar Protocolos de Emergência |
-| **Função** |  |
+| **Função** | realizar protocolos de emergência |
 | **Atores** |  |
-| **Pré-condição** | |
+| **Pré-condição** | Estar ocorrendo uma emergência |
 | **Pós-condição** |  |
-| **Fluxo principal** | |
-| **Fluxo alternativo** | |
+| **Fluxo principal** | 1. Sistema manda protocolo de emergência para o elevador. <br> 2. Elevadores recebem protocolo de emergência. <br> 3. Elevadores colocam como prioridade máxima seguir para o térreo e desabilitam qualquer tipo de pedido de fila. <br> 4. Elevadores seguem para o térreo. <br> 5. Elevadores abrem portas. <br> 6. Elevadores mantém porta aberta até protocolo de emergência for desativado no sistema. <br> |
+| **Fluxo alternativo** | 1e1. Sistema envia protocolo de emergência secundário. <br> 1e2. Elevadores recebem protocolo de emergência secundário e desabilitam qualquer recebimento de pedido de transporte. <br> 1e3. Elevadores seguem para o andar mais próximo (podendo ser inferior ou inferior). <br> 1e4. Elevadores abrem as portas. <br> 1e5. Elevadores verificam que o peso estar nulo. <br>1e6. Elevadores fecham as portas.<br> 1e7. Elevadores mantém porta fechada até protocolo de emergência for desativado no sistema.|
 | **Fluxo de exceção** | |
 
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-04: Verificar Peso |
-| **Função** |  |
+| **Função** | Verificar peso de acordo com o limite |
 | **Atores** |  |
-| **Pré-condição** | |
-| **Pós-condição** |  |
-| **Fluxo principal** | |
+| **Pré-condição** | Estar recebendo passageiros |
+| **Pós-condição** | Estar dentro do peso limite |
+| **Fluxo principal** | 1. Elevador recebe passageiro. <br> 2. Sistema verifica peso do elevador. <br> 3. Sistema verifica o peso com o peso limite dado pelo fabricante do elevador. <br> 4.1.1. Se o peso estiver a baixo, sistema libera elevador para seguir. <br> 4.1.2. Segue para o Caso de Uso UC-01.< br> 4.2.1. Se o peso estiver acima, sistema envia mensgaem que peso está acima do limite permitido. <br> 4.2.2. Elevador realiza um sinal sonoro para indicar que está acima do peso. <br> 4.2.3. Sistema fica pesando o elevador até que o peso seja abaixo do limite. <br> 4.2.4. Quando o peso for igual ou abaixo do limite, sistema libera elevador para poder seguir. <br> 4.2.5. Segue para o Caso de Uso UC-01.|
 | **Fluxo alternativo** | |
 | **Fluxo de exceção** | |
 
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-05: Controlar Elevadores |
-| **Função** |  |
-| **Atores** |  |
-| **Pré-condição** | |
-| **Pós-condição** |  |
-| **Fluxo principal** | |
-| **Fluxo alternativo** | |
+| **Função** | Programar elevadores |
+| **Atores** | Funcionário e Funcionário Master |
+| **Pré-condição** | Existir elevadores |
+| **Pós-condição** | Elevadores estarem configurados |
+| **Fluxo principal** | 1.Funiconário entra no sistema <br> 2.Funcionário seleciona o elevador que deseja configurar pelo menu principal. <br> 2.1.1. Funcionário seleciona a opção de sair do sistema. <br> 3.Sistemas tema mostra as opções de configuração no menu de configurações do elevador. <br> 3.1.1. Funcionário define o peso limite do elevador. <br> 3.1.2. Funcionário determina os andares em que o elevador irá operar. <br> 3.1.3. Funcionário determina os andares "VIPs". <br> 4. Funcionário salva as configurações. <br> 5. Sistema volta ao menu principal|
+| **Fluxo alternativo** | 1a.1. Funcionário Master loga no sistema <br> 1a.2. Sistema mostra o menu principal com a opção extra de cadastrar funcionário <br> 1a.3. Funcionário Master seleciona opção de cadastrar funcionários <br> 1a.4.Funcionário Master cadastra novo funcionário com sua matrícula <br> 1a.5. Funcionário Master entra novamente no menu principal e seleciona a opção de sair do sistema.|
 | **Fluxo de exceção** | |
 
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-06: Controlar Acesso |
-| **Função** |  |
-| **Atores** |  |
-| **Pré-condição** | |
+| **Função** | Cadastrar novos funcionários ao sistema |
+| **Atores** | Funcionário Master |
+| **Pré-condição** | Ter um funcionário não cadastrado |
 | **Pós-condição** |  |
-| **Fluxo principal** | |
+| **Fluxo principal** | 1. Funcionário Master loga no sistema <br> 2. Sistema mostra o menu principal com a opção extra de cadastrar funcionário <br> 3. Funcionário Master seleciona opção de cadastrar funcionários <br> 4.Funcionário Master cadastra novo funcionário com sua matrícula <br> 5. Funcionário Master entra novamente no menu principal e seleciona a opção de sair do sistema.| |
 | **Fluxo alternativo** | |
-| **Fluxo de exceção** | |
+| **Fluxo de exceção** | 4e.1. Sistema não reconhece a matrícula cadastrada. |
 
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-07: Realizar Registros de Auditoria |
-| **Função** |  |
+| **Função** | Realização de Registros pelo sistema |
 | **Atores** |  |
-| **Pré-condição** | |
+| **Pré-condição** | Ocorrer uma OC |
 | **Pós-condição** |  |
-| **Fluxo principal** | |
+| **Fluxo principal** | 1. Sistema registra uma ação. <br> 2. Sistema registra a ação ocorrida, hora da ocorrencia e se houve algum erro enquanto este evento ocorria.  |
 | **Fluxo alternativo** | |
 | **Fluxo de exceção** | |
 
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-08: Verificar Acesso VIP |
-| **Função** |  |
-| **Atores** |  |
-| **Pré-condição** | |
-| **Pós-condição** |  |
-| **Fluxo principal** | |
-| **Fluxo alternativo** | |
+| **Função** | Ferificar acesso aos andares VIP |
+| **Atores** | Usuário |
+| **Pré-condição** | Andar VIP escolhido|
+| **Pós-condição** | Acesso concedido ou negado ao andar |
+| **Fluxo principal** | 1. O usuário seleciona um andar vip. <br>2. O sistema solicita o reconhecimento facial pela camera da botoadeira. <br> 3. O Usuário realiza o reconhecimento facial. <br> 4. O Sistema realiza o reconhecimento facial. <br> 5. O sistema reconhece o Usuário como VIP <br> 6. O sistema segue o fluxo do UC-01, fluxo Principal 3|
+| **Fluxo alternativo** | 5.a1.1 O Sistema não reconhece o usuário como VIP 5a1.2 O sistema emite um sinal de acesso negado para o usuário e limpa o display da botoadeira. |
 | **Fluxo de exceção** | |
