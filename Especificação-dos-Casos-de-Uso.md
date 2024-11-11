@@ -83,5 +83,5 @@
 | **Pré-condição** | Andar VIP escolhido|
 | **Pós-condição** | Acesso concedido ou negado ao andar |
 | **Fluxo principal** | 1. O usuário seleciona um andar vip. <br>2. O sistema solicita o reconhecimento facial pela camera da botoadeira. <br> 3. O Usuário realiza o reconhecimento facial. <br> 4. O Sistema realiza o reconhecimento facial. <br> 5. O sistema reconhece o Usuário como VIP <br> 6. O sistema segue o fluxo do UC-01, fluxo Principal 3|
-| **Fluxo alternativo** | 5.a1.1 O Sistema não reconhece o usuário como VIP 5a1.2 O sistema emite um sinal de acesso negado para o usuário e limpa o display da botoadeira. |
+| **Fluxo alternativo** | 5.a1.1 O Sistema não reconhece o usuário como VIP <br> 5a1.2 O sistema emite um sinal de acesso negado para o usuário e limpa o display da botoadeira. |
 | **Fluxo de exceção** | |
