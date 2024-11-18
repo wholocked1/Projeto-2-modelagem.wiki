@@ -27,3 +27,4 @@
 ![image](https://github.com/wholocked1/Projeto-2-modelagem/blob/main/Diagrama-Sequencia/Configurar_Usuarios.svg)
 
 # Verificar VIP
+![image](https://github.com/wholocked1/Projeto-2-modelagem/blob/main/Diagrama-Sequencia/Verificar_VIP.svg)
