@@ -9,3 +9,11 @@
 # Atualizar Display
 
 ![image](https://github.com/wholocked1/Projeto-2-modelagem/blob/main/Diagrama-Sequencia/DiagramaSequanciaDisplay.svg)
+
+# Enviar Andar
+
+![image](https://github.com/wholocked1/Projeto-2-modelagem/blob/main/Diagrama-Sequencia/Enviar_andar.svg)
+
+# Abre e Fecha Porta
+
+![image](https://github.com/wholocked1/Projeto-2-modelagem/blob/main/Diagrama-Sequencia/Abre_FechaPorta.svg)
