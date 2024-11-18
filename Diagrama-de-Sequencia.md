@@ -17,3 +17,11 @@
 # Abre e Fecha Porta
 
 ![image](https://github.com/wholocked1/Projeto-2-modelagem/blob/main/Diagrama-Sequencia/Abre_FechaPorta.svg)
+
+# Mover Elevador
+
+# Configurar Elevadores
+
+# Configurar Usuários
+
+# Verificar VIP
