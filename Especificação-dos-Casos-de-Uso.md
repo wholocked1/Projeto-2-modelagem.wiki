@@ -38,7 +38,7 @@
 | **Atores** |  |
 | **Pré-condição** | Estar recebendo passageiros |
 | **Pós-condição** | Estar dentro do peso limite |
-| **Fluxo principal** | 1. Elevador recebe passageiro. <br> 2. Sistema verifica peso do elevador. <br> 3. Sistema verifica o peso com o peso limite dado pelo fabricante do elevador. <br> 4.1.1. Se o peso estiver a baixo, sistema libera elevador para seguir. <br> 4.1.2. Segue para o Caso de Uso UC-01. < br> 4.2.1. Se o peso estiver acima, sistema envia mensgaem que peso está acima do limite permitido. <br> 4.2.2. Elevador realiza um sinal sonoro para indicar que está acima do peso. <br> 4.2.3. Sistema fica pesando o elevador até que o peso seja abaixo do limite. <br> 4.2.4. Quando o peso for igual ou abaixo do limite, sistema libera elevador para poder seguir. <br> 4.2.5. Segue para o Caso de Uso UC-01.|
+| **Fluxo principal** | 1. Elevador recebe passageiro. <br> 2. Sistema verifica peso do elevador. <br> 3. Sistema verifica o peso com o peso limite dado pelo fabricante do elevador. <br> 4.1.1. Se o peso estiver a baixo, sistema libera elevador para seguir. <br> 4.1.2. Segue para o Caso de Uso UC-01. <br> 4.2.1. Se o peso estiver acima, sistema envia mensgaem que peso está acima do limite permitido. <br> 4.2.2. Elevador realiza um sinal sonoro para indicar que está acima do peso. <br> 4.2.3. Sistema fica pesando o elevador até que o peso seja abaixo do limite. <br> 4.2.4. Quando o peso for igual ou abaixo do limite, sistema libera elevador para poder seguir. <br> 4.2.5. Segue para o Caso de Uso UC-01.|
 | **Fluxo alternativo** | |
 | **Fluxo de exceção** | |
 
