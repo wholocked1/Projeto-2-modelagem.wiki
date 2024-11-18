@@ -20,6 +20,8 @@
 
 # Mover Elevador
 
+![image](https://github.com/wholocked1/Projeto-2-modelagem/blob/main/Diagrama-Sequencia/mover_elevadores.svg)
+
 # Configurar Elevadores
 
 # Configurar Usuários
