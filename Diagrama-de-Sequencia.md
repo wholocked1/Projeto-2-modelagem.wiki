@@ -24,6 +24,8 @@
 
 # Configurar Elevadores
 
+![image](https://github.com/wholocked1/Projeto-2-modelagem/blob/main/Diagrama-Sequencia/configurarElevadores.svg)
+
 # Configurar Usuários
 
 ![image](https://github.com/wholocked1/Projeto-2-modelagem/blob/main/Diagrama-Sequencia/Configurar_Usuarios.svg)
