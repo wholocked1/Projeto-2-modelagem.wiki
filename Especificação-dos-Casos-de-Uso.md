@@ -78,7 +78,7 @@
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-08: Verificar Acesso VIP |
-| **Função** | Ferificar acesso aos andares VIP |
+| **Função** | Verificar acesso aos andares VIP |
 | **Atores** | Usuário |
 | **Pré-condição** | Andar VIP escolhido|
 | **Pós-condição** | Acesso concedido ou negado ao andar |
